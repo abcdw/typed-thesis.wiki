@@ -1,6 +1,8 @@
 Welcome to the typed-thesis wiki!
 
-# Related research papers
+# Related research papers/posts
+- [X] [The advantages of static typing, simply stated](https://pchiusano.github.io/2016-09-15/static-vs-dynamic.html)
+- [X] [Typed X just doesn't pan out?](http://lambda-the-ultimate.org/node/5297)
 - [x] [Static Typing Where Possible, Dynamic Typing When Needed: The End of the Cold War Between Programming Languages](https://www.ics.uci.edu/~lopes/teaching/inf212W12/readings/rdl04meijer.pdf)
 - [ ] [On Contract Satisfaction in a Higher-Order World](http://www.ccs.neu.edu/racket/pubs/df-toplas11.pdf)
 - [ ] [The Design and Implementation of Typed Scheme](http://www.ccs.neu.edu/racket/pubs/popl08-thf.pdf)
