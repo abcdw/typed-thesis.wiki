@@ -3,6 +3,11 @@ Welcome to the typed-thesis wiki!
 # Useful links
 - [Expample of good error messages](http://arachne-framework.org/posts/2016/community-update-3/)
 
+# Some ideas
+- The most common bugs caught by static typing are also the least critical sort of bug.
+- In most contexts, catching a bug with a test is going to be cheaper than catching it with types. This is particularly true for bugs found after the fact.
+- Most existing static type systems also come with a build time cost that makes testing in general more expensive.
+ 
 # Related research papers/posts
 - [ ] [Static typing will not save us from broken software](http://www.drmaciver.com/2016/10/static-typing-will-not-save-us-from-broken-software/)
 - [X] [The advantages of static typing, simply stated](https://pchiusano.github.io/2016-09-15/static-vs-dynamic.html)
