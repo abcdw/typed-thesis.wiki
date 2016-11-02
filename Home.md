@@ -1,7 +1,9 @@
 Welcome to the typed-thesis wiki!
 
 # Useful links
+## Similiar projects
 - [Expample of good error messages](http://arachne-framework.org/posts/2016/community-update-3/)
+- [Hypothesis](http://hypothesis.works/) - automatic testing framework
 
 # Some ideas
 - The most common bugs caught by static typing are also the least critical sort of bug.
