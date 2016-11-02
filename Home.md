@@ -1,6 +1,7 @@
 Welcome to the typed-thesis wiki!
 
 # Related research papers/posts
+- [ ] [Static typing will not save us from broken software](http://www.drmaciver.com/2016/10/static-typing-will-not-save-us-from-broken-software/)
 - [X] [The advantages of static typing, simply stated](https://pchiusano.github.io/2016-09-15/static-vs-dynamic.html)
 - [X] [Typed X just doesn't pan out?](http://lambda-the-ultimate.org/node/5297)
 - [x] [Static Typing Where Possible, Dynamic Typing When Needed: The End of the Cold War Between Programming Languages](https://www.ics.uci.edu/~lopes/teaching/inf212W12/readings/rdl04meijer.pdf)
