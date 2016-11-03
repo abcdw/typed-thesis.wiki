@@ -13,6 +13,7 @@ Welcome to the typed-thesis wiki!
 # Related research papers/posts
 - [X] [Static typing will not save us from broken software](http://www.drmaciver.com/2016/10/static-typing-will-not-save-us-from-broken-software/)
 - [X] [The advantages of static typing, simply stated](https://pchiusano.github.io/2016-09-15/static-vs-dynamic.html)
+- [ ] [Custom defn macro](http://blog.klipse.tech//clojure/2016/10/10/defn-args.html)
 - [X] [Typed X just doesn't pan out?](http://lambda-the-ultimate.org/node/5297)
 - [x] [Static Typing Where Possible, Dynamic Typing When Needed: The End of the Cold War Between Programming Languages](https://www.ics.uci.edu/~lopes/teaching/inf212W12/readings/rdl04meijer.pdf)
 - [ ] [On Contract Satisfaction in a Higher-Order World](http://www.ccs.neu.edu/racket/pubs/df-toplas11.pdf)
