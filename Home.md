@@ -21,3 +21,4 @@ Welcome to the typed-thesis wiki!
 - [ ] [The Design and Implementation of Typed Scheme](http://www.ccs.neu.edu/racket/pubs/popl08-thf.pdf)
 - [ ] [Is Sound Gradual Typing Dead?](http://www.ccs.neu.edu/racket/pubs/popl16-tfgnvf.pdf)
 - [ ] [A Comparative Study of Programming Languages in Rosetta Code](http://arxiv.org/pdf/1409.0252.pdf)
+- [ ] [Automatic annotations(typed+spec)](http://frenchy64.github.io/2016/08/07/automatic-annotations.html)
