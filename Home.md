@@ -24,3 +24,4 @@ Welcome to the typed-thesis wiki!
 - [ ] [Automatic annotations(typed+spec)](http://frenchy64.github.io/2016/08/07/automatic-annotations.html)
 - [ ] [About spec](http://clojure.org/about/spec)
 - [ ] [Bare Metal clojure](https://www.youtube.com/watch?v=yGko70hIEwk)
+- [ ] http://matt.might.net/papers/might2011derivatives.pdf
